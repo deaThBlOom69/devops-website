@@ -1,0 +1,10 @@
+services:
+  website:
+    image: nginx
+    container_name: mywebsite
+
+    ports:
+      - "80:80"
+
+    volumes:
+      - ./:/usr/share/nginx/html
